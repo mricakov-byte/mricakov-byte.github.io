@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="uz" translate="no" class="notranslate">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no"
+    />
+    <!--
+      Chrome offered to translate the till on every monoblock and tablet (owner,
+      2026-10-14): the screens are Uzbek by design, in Cyrillic or Latin as the
+      staff chose, and a translation bar over the top row is noise. Both the
+      Google meta and the translate attribute are needed - older Chrome reads one,
+      newer the other.
+    -->
+    <meta name="google" content="notranslate" />
+    <meta name="theme-color" content="#14532D" />
+    <!-- Faqat yorug' ko'rinish (egasi, 2026-11-19: «tungi rejimni qo'llab-quvvatlamasin»): Windows/Chrome qorong'i rejimi sahifaga tegmaydi. -->
+    <meta name="color-scheme" content="only light" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <!--
+      Bosh ekranga qo'yilganda ilovaday ochilsin.
+
+      Ofitsiantlar POS ni telefonda ishlatadi va brauzer manzil qatori bilan
+      ochilsa u sayt bo'lib qoladi: har safar havolani topish kerak, tasodifan
+      boshqa sahifaga o'tib ketiladi va ekranning yuqori qismi behuda ketadi.
+      Manifest (display: fullscreen, 2026-10-13) va apple-* teglari bilan yorliq to‘liq ekranli, o‘z ikonkasi
+      bilan ochiladi - ya'ni telefonda ilova.
+
+      Xizmat ishchisi (service worker) ataylab yo'q: u faqat HTTPS da ishlaydi,
+      zaldagi server esa oddiy HTTP - shuning uchun uni qo'shish hech narsa
+      bermaydi, faqat eskirgan nusxa ko'rsatish xavfini tug'diradi.
+    -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="leveluppos" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+
+    <title>leveluppos kassa</title>
+    <script type="module" crossorigin src="/assets/index-DejsHYXc.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-CEItpiaH.js">
+    <link rel="modulepreload" crossorigin href="/assets/data-Cuy_JupH.js">
+    <link rel="modulepreload" crossorigin href="/assets/realtime-BCT6OVBj.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-MpCQUpr2.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <!--
+      A page that draws nothing tries again by itself (2026-10-16 16:18: a broken
+      build left the server laptop blank, and a monoblock has no keyboard to
+      reload with). Every 30 s while #root is empty; once a fixed page is up,
+      the screen comes back without anyone touching it.
+    -->
+    <script>
+      setInterval(function () {
+        var root = document.getElementById('root');
+        if (root && !root.firstElementChild) location.reload();
+      }, 30000);
+    </script>
+  </body>
+</html>

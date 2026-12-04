@@ -1,0 +1,1 @@
+function f(t){return`${t}-${e(16)}`}function e(t){const n=globalThis.crypto;if(n!=null&&n.getRandomValues){const o=new Uint8Array(t);return n.getRandomValues(o),Array.from(o,a=>a.toString(16).padStart(2,"0")).join("")}let r="";for(;r.length<t*2;)r+=Math.floor(Math.random()*4294967295).toString(16).padStart(8,"0");return r.slice(0,t*2)}export{f as i};
