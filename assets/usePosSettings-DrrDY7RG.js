@@ -1,1 +1,0 @@
-import{a}from"./data-Cuy_JupH.js";import{k as r,X as t,Y as o,Z as i,$ as n,b as l}from"./index-DejsHYXc.js";function c(){const{data:s}=a({queryKey:["pos-settings"],queryFn:()=>l.posSettings(),staleTime:6e5}),e=s??{...i,serviceChargePercent:0,serviceCharges:t(),autoCloseShift:r(null)};return o(e.hallOrder??[]),n(e.payLabels??{}),e}export{c as u};

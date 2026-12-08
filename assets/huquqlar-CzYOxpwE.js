@@ -1,0 +1,1 @@
+import{a as e}from"./data-Cuy_JupH.js";import{r}from"./index-DhgRlXae.js";const a={ombor:!0,onlineSayt:!0,qrMenyu:!0,saytIntegratsiya:!0,buyurtmaBot:!0,hisobotBot:!0,ofitsiantHavola:!1,saytOziBoshqaradi:!0,navbatEkran:!0};function n(t=!0){return e({queryKey:["funksiyalar"],queryFn:()=>r("/fodsayt/funksiyalar"),enabled:t,staleTime:6e4,refetchInterval:12e4}).data??a}export{n as u};
