@@ -1,0 +1,1 @@
+import{a}from"./data-COzvgw3c.js";import{k as r,_ as t,$ as o,a0 as i,a1 as n,b as l}from"./index-_dxeJSfu.js";function c(){const{data:s}=a({queryKey:["pos-settings"],queryFn:()=>l.posSettings(),staleTime:6e5}),e=s??{...i,serviceChargePercent:0,serviceCharges:t(),autoCloseShift:r(null)};return o(e.hallOrder??[]),n(e.payLabels??{}),e}export{c as u};
